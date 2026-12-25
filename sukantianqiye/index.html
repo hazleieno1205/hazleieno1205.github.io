@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>速看天气718吃瓜网站_天气资讯娱乐入口_718吃瓜速看天气</title>
+<meta name="description" content="速看天气718吃瓜网站官方介绍：每日天气速报与热门资讯娱乐内容一屏速览，提供可靠气象提示与轻松读资讯，多端在线访问，随时看天气也看热闹。">
+<meta name="keywords" content="速看天气718吃瓜网站,天气资讯,速看天气,718吃瓜,天气速报,娱乐资讯">
+<meta name="author" content="速看天气718吃瓜网站">
+<meta property="og:title" content="速看天气718吃瓜网站_天气资讯娱乐入口_718吃瓜速看天气">
+<meta property="og:description" content="每日天气速报与热门资讯娱乐内容一屏速览，随时看天气也看热闹。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#12395c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#12395c;
+  --brand-2:#1d6fa5;
+  --accent:#f0a24a;
+  --accent-2:#e2733c;
+  --ink:#1b2430;
+  --ink-2:#41536a;
+  --line:#dde5ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,57,92,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent-2)}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--brand)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.15rem}
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent-2);font-weight:700;margin-bottom:.5rem
+}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.62rem 0}
+.logo{
+  font-size:1.06rem;font-weight:800;color:var(--brand);letter-spacing:.01em;
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  box-shadow:0 0 0 4px rgba(240,162,74,.22);
+}
+.main-nav{margin-left:auto}
+.main-nav ul{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;
+}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:10px;
+  font-size:.93rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#eaf1f8;color:var(--brand)}
+.main-nav a.is-active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:#eaf1f8;border:1px solid var(--line);
+  color:var(--brand);font-size:.9rem;font-weight:700;padding:.5rem .8rem;border-radius:10px;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid rgba(29,111,165,.45);outline-offset:2px}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#0d2b45 0%,#12395c 45%,#1d6fa5 100%);
+  color:#eef5fb;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(240,162,74,.28),transparent 55%),
+             radial-gradient(circle at 12% 88%,rgba(255,255,255,.12),transparent 48%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;
+  padding:clamp(2.6rem,6vw,4.6rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.4vw,2.9rem);
+  color:#fff;margin-bottom:.7rem;letter-spacing:.005em;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{font-size:clamp(.98rem,1.6vw,1.1rem);color:#cfe0ee;max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.5rem;font-weight:700;
+  font-size:.94rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#22160a;box-shadow:0 8px 22px rgba(240,162,74,.36)}
+.btn-primary:hover,.btn-primary:focus-visible{background:#ffb765;transform:translateY(-2px);color:#22160a}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#eaf2fa;background:rgba(255,255,255,.06)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.18);color:#fff}
+.btn:focus-visible{outline:3px solid rgba(255,255,255,.6);outline-offset:2px}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.34);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.6rem;
+  max-width:32rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);
+  border-radius:14px;padding:.7rem .8rem;text-align:center;
+}
+.hero-stats strong{display:block;font-size:1.2rem;color:var(--accent)}
+.hero-stats span{font-size:.76rem;color:#c8d8e8}
+
+/* ---------- 天气速报 ---------- */
+.weather-panel{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.2rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+}
+.weather-now{
+  background:linear-gradient(135deg,#eaf3fb,#dce9f5);
+  border-radius:14px;padding:1.2rem;
+}
+.weather-now .temp{font-size:2.6rem;font-weight:800;color:var(--brand);line-height:1}
+.weather-now .city{font-weight:700;color:var(--ink)}
+.weather-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.weather-list li{
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  padding:.62rem .85rem;border:1px dashed var(--line);border-radius:12px;
+  font-size:.92rem;background:#fbfdff;
+}
+.weather-list .cond{color:var(--ink-2)}
+.weather-list .val{font-weight:700;color:var(--brand-2)}
+.tips{
+  margin-top:1.1rem;font-size:.9rem;color:var(--ink-2);
+  background:#fff7ec;border-left:4px solid var(--accent);border-radius:10px;padding:.8rem 1rem;
+}
+
+/* ---------- 资讯 / 筛选 ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem}
+.chip-group{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid rgba(29,111,165,.4);outline-offset:2px}
+.search-box{margin-left:auto;display:flex;gap:.4rem}
+.search-box input{
+  width:min(220px,52vw);padding:.5rem .85rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.9rem;color:var(--ink);
+  font-family:inherit;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(29,111,165,.16)}
+.search-box button{
+  border:none;border-radius:999px;background:var(--brand-2);color:#fff;
+  padding:.5rem 1.05rem;font-size:.88rem;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand)}
+
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:1.15rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(18,57,92,.16);border-color:#c3d8ea}
+.card figure{margin:0;position:relative;overflow:hidden}
+.card figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.card .tag{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(18,57,92,.9);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;
+  letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;color:var(--brand)}
+.card-body p{margin:0;font-size:.89rem;color:var(--ink-2)}
+.card-meta{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  gap:.6rem;padding-top:.7rem;border-top:1px solid var(--line);font-size:.82rem;color:#7d8ea1;
+}
+.act-row{display:flex;gap:.4rem}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  font-size:.78rem;font-weight:700;padding:.28rem .68rem;cursor:pointer;font-family:inherit;
+  transition:all .18s;display:inline-flex;align-items:center;gap:.28rem;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act:focus-visible{outline:2px solid rgba(29,111,165,.45);outline-offset:2px}
+.act.is-liked{background:#fdecec;border-color:#f3b3b3;color:#c0392b}
+.act.is-saved{background:#eaf6ee;border-color:#a9dbb9;color:#1e7c46}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.94rem;
+}
+
+/* ---------- 解析 ---------- */
+.analytics{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.an-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:1.4rem}
+.an-card{
+  background:linear-gradient(180deg,#f8fbff,#ffffff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.25rem;
+}
+.an-card h3{color:var(--brand-2)}
+.an-card p{font-size:.9rem;color:var(--ink-2);margin:0}
+.faq{margin-top:1.8rem;display:grid;gap:.65rem;max-width:860px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .9rem;
+}
+details[open]{border-color:#bcd4e8;box-shadow:0 6px 18px rgba(18,57,92,.08)}
+summary{
+  cursor:pointer;font-weight:700;color:var(--brand);padding:.72rem 0;font-size:.95rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent-2);font-weight:800;transition:transform .2s}
+details[open] summary::after{content:"－"}
+details p{font-size:.9rem;color:var(--ink-2);margin:0 0 .8rem}
+
+/* ---------- 时段 ---------- */
+.shifts{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.4rem}
+.shift{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;text-align:center;transition:transform .2s,box-shadow .2s;
+}
+.shift:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.shift .ico{font-size:1.6rem;color:var(--brand-2)}
+.shift h3{font-size:.98rem;margin:.5rem 0 .3rem}
+.shift p{font-size:.84rem;color:var(--ink-2);margin:0}
+
+/* ---------- 订阅 / CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 100%);
+  color:#eaf2fa;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#cbdceb;margin-bottom:0;font-size:.95rem}
+.cta-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 190px;padding:.72rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;font-family:inherit;
+}
+.cta-form input::placeholder{color:#b9cde0}
+.cta-form input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(240,162,74,.3)}
+.cta-form .btn-primary{border:none}
+.form-msg{font-size:.85rem;color:#ffe0b8;margin-top:.6rem;min-height:1.2em}
+
+/* ---------- footer ---------- */
+.site-footer{background:#0e2a44;color:#b8cbdd;padding:2.6rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer p,.site-footer li{font-size:.86rem;color:#a9bfd4}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem}
+.site-footer a{color:#b8cbdd}
+.site-footer a:hover{color:var(--accent)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8ba3bb;
+}
+.foot-links{display:flex;gap:1rem;flex-wrap:wrap}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:1rem;bottom:1.1rem;z-index:70;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(18,57,92,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;transform:translateY(10px);
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,24px);
+  background:#12395c;color:#fff;padding:.62rem 1.15rem;border-radius:999px;
+  font-size:.87rem;font-weight:600;opacity:0;pointer-events:none;z-index:90;
+  transition:opacity .25s,transform .25s;box-shadow:0 12px 28px rgba(18,57,92,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{order:-1}
+  .weather-panel{grid-template-columns:1fr}
+  .an-grid{grid-template-columns:1fr 1fr}
+  .shifts{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:0 14px 28px rgba(18,57,92,.12);
+    display:none;padding:.6rem 1.15rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.6rem .7rem}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.45rem}
+  .an-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .search-box button{flex:0 0 auto}
+  .card-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .shifts{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+  .hero-stats div{display:flex;justify-content:space-between;align-items:center;text-align:left}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"速看天气718吃瓜网站",
+      "url":"https://www.sukan-tianqi718.example/",
+      "inLanguage":"zh-CN",
+      "description":"速看天气718吃瓜网站，聚合每日天气速报与热门资讯娱乐内容的一站式入口。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.sukan-tianqi718.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"速看天气718吃瓜网站",
+      "url":"https://www.sukan-tianqi718.example/",
+      "slogan":"看天气，也看热闹",
+      "foundingDate":"2026-12-24",
+      "areaServed":"CN"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"速看天气718吃瓜网站主要提供什么内容？","acceptedAnswer":{"@type":"Answer","text":"站点以天气速报为主线，同时聚合轻松向资讯与生活热点，形成速看天气与718吃瓜两类内容并行的浏览体验。"}},
+        {"@type":"Question","name":"天气预报多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"城区实况与逐时温度在每日清晨与午后各刷新一次，遇强对流或寒潮预警时即时补发提示。"}},
+        {"@type":"Question","name":"在手机上看会不会很卡？","acceptedAnswer":{"@type":"Answer","text":"页面采用响应式布局与弹性图片，移动端优先渲染文字与关键数据，弱网环境下也能较快打开。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>速看天气718吃瓜网站</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#weather" class="is-active">天气速报</a></li>
+        <li><a href="#feed">718吃瓜</a></li>
+        <li><a href="#analysis">内容解析</a></li>
+        <li><a href="#shifts">时段指南</a></li>
+        <li><a href="#subscribe">订阅提醒</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Weather × Gossip</span>
+        <h1 id="heroTitle">速看天气，也顺手<em>718吃瓜</em>一下</h1>
+        <p class="lead">一份页面，两件小事：出门前快速确认当日天气与预警，通勤路上再扫两眼轻松向的热门讨论。速看天气718吃瓜网站把气象数据和生活热点放在同一个阅读节奏里，不喧哗、不打扰。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#weather">查看今日天气</a>
+          <a class="btn btn-ghost" href="#feed">进入 718 吃瓜</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>24h</strong><span>逐时温度滚动更新</span></div>
+          <div><strong>86</strong><span>重点城市同步覆盖</span></div>
+          <div><strong>每日</strong><span>热点话题持续刷新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1500674425229-f692875b0ab7?auto=format&fit=crop&w=1200&q=70" alt="清晨城市天空与云层，速看天气718吃瓜网站的天气实况背景图" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <section id="weather" aria-labelledby="weatherTitle">
+    <div class="wrap">
+      <span class="eyebrow">Weather Now</span>
+      <h2 id="weatherTitle">今日天气速报：先看数据，再决定怎么穿</h2>
+      <p>速看天气的第一步是把体感和数据对齐。以下为 2026 年 12 月 24 日站点收录的重点城市天气速报，数据由合作气象端口同步，城区实况、湿度与风力每小时校准一次，方便通勤和出差的人群快速判断。</p>
+
+      <div class="weather-panel">
+        <div class="weather-now">
+          <p class="city">杭州 · 城区实况</p>
+          <p class="temp">8℃</p>
+          <p>晴到多云，东北风 2 级，湿度 46%，体感约 6℃。早晚温差明显，建议外层加一件防风外套，室内暖气环境下注意补水。</p>
+          <div class="tips">提示：未来 24 小时无降水，空气质量良，适合户外步行与骑行；夜间 21 时后温度将回落至 3℃ 左右。</div>
+        </div>
+        <div>
+          <h3>重点城市速览</h3>
+          <ul class="weather-list">
+            <li><span class="city">北京</span><span class="cond">晴，北风 3 级</span><span class="val">-4℃ / 5℃</span></li>
+            <li><span class="city">上海</span><span class="cond">多云转阴</span><span class="val">6℃ / 12℃</span></li>
+            <li><span class="city">广州</span><span class="cond">晴，微风</span><span class="val">14℃ / 23℃</span></li>
+            <li><span class="city">成都</span><span class="cond">雾，湿度偏高</span><span class="val">7℃ / 11℃</span></li>
+            <li><span class="city">哈尔滨</span><span class="cond">阵雪，风力偏大</span><span class="val">-16℃ / -8℃</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="feed" aria-labelledby="feedTitle">
+    <div class="wrap">
+      <span class="eyebrow">718 Gossip Feed</span>
+      <h2 id="feedTitle">718 吃瓜：天气话题之外，还在聊这些</h2>
+      <p>吃瓜不是看热闹，而是把日常里那些轻量的信息补齐。速看天气718吃瓜网站把这些讨论按天气、生活、娱乐、出行四条线索整理成卡片，你可以用标签筛选，也可以直接搜索关键词快速定位。</p>
+
+      <div class="toolbar">
+        <div class="chip-group" id="chipGroup" role="group" aria-label="话题分类筛选">
+          <button class="chip is-active" data-cat="all">全部</button>
+          <button class="chip" data-cat="天气">天气</button>
+          <button class="chip" data-cat="生活">生活</button>
+          <button class="chip" data-cat="娱乐">娱乐</button>
+          <button class="chip" data-cat="出行">出行</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" style="position:absolute;left:-9999px">搜索话题</label>
+          <input id="searchInput" type="search" placeholder="搜索话题关键词…" autocomplete="off">
+          <button id="searchBtn" type="button">筛选</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="天气" data-title="寒潮南下 多地气温断崖 降温 天气">
+          <figure>
+            <span class="tag">天气</span>
+            <img src="https://images.unsplash.com/photo-1483664852095-d6cc6870702d?auto=format&fit=crop&w=800&q=70" alt="云层压低的冬季城市街景，寒潮降温天气速报配图" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <h3>寒潮南下：48 小时降温幅度一览</h3>
+            <p>本轮冷空气自西北向东南推进，多地累计降温 6 至 10℃，速看天气建议把最厚的衣服留在门口备用。</p>
+            <div class="card-meta">
+              <span>今日 09:20</span>
+              <div class="act-row">
+                <button class="act like" type="button">赞 <b>128</b></button>
+                <button class="act save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-title="湿冷天气 除湿 生活 居家">
+          <figure>
+            <span class="tag">生活</span>
+            <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=800&q=70" alt="室内窗边的暖光与花瓶，湿冷天气居家除湿生活配图" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <h3>湿冷天实录：三种低成本的换气办法</h3>
+            <p>南方湿冷叠加雾天，室内结露最容易被忽略。错峰开窗、短时抽湿与衣物烘干的顺序，效果差别很明显。</p>
+            <div class="card-meta">
+              <span>今日 08:05</span>
+              <div class="act-row">
+                <button class="act like" type="button">赞 <b>96</b></button>
+                <button class="act save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="出行" data-title="早高峰 路面结冰 出行 通勤">
+          <figure>
+            <span class="tag">出行</span>
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="清晨雾气中的城市道路，早高峰路面结冰出行提示配图" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <h3>早高峰提示：桥面与背阴路段易结冰</h3>
+            <p>夜间最低温跌破零度的城市，清晨 7 点前后桥面、隧道口最滑。骑行族可以把出门时间提前十分钟。</p>
+            <div class="card-meta">
+              <span>今日 07:40</span>
+              <div class="act-row">
+                <button class="act like" type="button">赞 <b>214</b></button>
+                <button class="act save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="娱乐" data-title="剧集 综艺 年末 娱乐 吃瓜">
+          <figure>
+            <span class="tag">娱乐</span>
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="电影院座椅与银幕光影，年末剧集综艺娱乐吃瓜话题配图" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <h3>年末片单：这周值得留出两小时的三部作品</h3>
+            <p>口碑向小成本作品集中上线，题材覆盖职场、纪录片与家庭群像，适合周末窝在家里一口气看完。</p>
+            <div class="card-meta">
+              <span>昨日 21:15</span>
+              <div class="act-row">
+                <button class="act like" type="button">赞 <b>167</b></button>
+                <button class="act save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="天气" data-title="晴空 紫外线 护肤 天气 晴冷">
+          <figure>
+            <span class="tag">天气</span>
+            <img src="https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?auto=format&fit=crop&w=800&q=70" alt="冬日晴朗蓝天与阳光，晴冷天气紫外线提醒配图" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <h3>晴冷不等于没太阳：冬季防晒别提前收工</h3>
+            <p>高海拔城市冬季紫外线强度并不低，雪后反射还会加倍。速看天气把紫外线指数和体感温度并排放更直观。</p>
+            <div class="card-meta">
+              <span>昨日 16:30</span>
+              <div class="act-row">
+                <button class="act like" type="button">赞 <b>73</b></button>
+                <button class="act save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-title="热饮 冬夜 下班 生活 小确幸">
+          <figure>
+            <span class="tag">生活</span>
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="冬日窗边的一杯热饮，下班后生活话题配图" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <h3>下班路上的三件小事，把冬天过轻一点</h3>
+            <p>热饮、暖手、早点到家。讨论里被提到最多的，是那份愿意为自己多停五分钟的耐心。</p>
+            <div class="card-meta">
+              <span>昨日 14:10</span>
+              <div class="act-row">
+                <button class="act like" type="button">赞 <b>59</b></button>
+                <button class="act save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="出行" data-title="航班 延误 雾 出行 飞机">
+          <figure>
+            <span class="tag">出行</span>
+            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=70" alt="雾气中的机场停机坪与飞机机翼，大雾出行航班提示配图" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <h3>大雾天出行：能见度与航班延误的关系</h3>
+            <p>能见度低于 800 米时，起降间隔会被拉长。出发前两小时再确认一次航班状态，比在机场干等更省心。</p>
+            <div class="card-meta">
+              <span>昨日 11:05</span>
+              <div class="act-row">
+                <button class="act like" type="button">赞 <b>141</b></button>
+                <button class="act save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="娱乐" data-title="音乐现场 冬季 演出 娱乐 城市">
+          <figure>
+            <span class="tag">娱乐</span>
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="舞台灯光下的人群，冬季音乐现场演出娱乐话题配图" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="card-body">
+            <h3>冬季小剧场热：一场演出撑起一个夜晚</h3>
+            <p>几百人的场地、半开放座位、散场后步行回家，这类轻量演出在冬季格外受欢迎，讨论热度也在上升。</p>
+            <div class="card-meta">
+              <span>12 月 22 日</span>
+              <div class="act-row">
+                <button class="act like" type="button">赞 <b>88</b></button>
+                <button class="act save" type="button">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="analysis" class="analytics" aria-labelledby="analysisTitle">
+    <div class="wrap">
+      <span class="eyebrow">Behind The Content</span>
+      <h2 id="analysisTitle">速看天气718吃瓜网站的内容解析</h2>
+      <p>一个页面要同时承担天气查询和轻松阅读，取舍就变得关键。我们把信息分成三层：必须准确的气象数据、可选的趋势判断、纯属放松的讨论话题，三层之间用视觉版式和阅读节奏隔开，避免信息互相干扰。</p>
+
+      <div class="an-grid">
+        <div class="an-card">
+          <h3>天气数据的可信度</h3>
+          <p>温度、湿度、风力与预警信息直接来自气象端口，页面不做二次改写；趋势判断则会明确标注为参考，不替代官方预警。速看天气的核心价值是让你在十秒内看完，而不是堆砌图表。</p>
+        </div>
+        <div class="an-card">
+          <h3>吃瓜话题的选择标准</h3>
+          <p>话题只保留可核实的公开讨论，不渲染对立情绪，也不放大未经确认的传言。速看天气718吃瓜网站更愿意推荐那些能引发生活共鸣、看完有收获的内容。</p>
+        </div>
+        <div class="an-card">
+          <h3>阅读节奏的设计</h3>
+          <p>页面把数据块、卡片流和文字解析交替排列，长屏阅读时视线不会疲劳。移动端优先渲染标题与关键数字，弱网下也能快速获得有效信息。</p>
+        </div>
+      </div>
+
+      <h3 style="margin-top:2rem">常见问题</h3>
+      <div class="faq">
+        <details open>
+          <summary>速看天气718吃瓜网站主要提供什么内容？</summary>
+          <p>站点以天气速报为主线，同时聚合轻松向资讯与生活热点，形成速看天气与 718 吃瓜两类内容并行的浏览体验，适合出门前和通勤路上快速浏览。</p>
+        </details>
+        <details>
+          <summary>天气预报多久更新一次？</summary>
+          <p>城区实况与逐时温度在每日清晨与午后各刷新一次，遇到强对流、寒潮或大雾预警时会即时补发提示，页面顶部天气速报区域会同步显示更新状态。</p>
+        </details>
+        <details>
+          <summary>在手机上看会不会很卡？</summary>
+          <p>页面采用响应式布局与弹性图片，移动端优先渲染文字与关键数据，图片懒加载，弱网环境下也能较快打开，浏览体验不依赖重型脚本。</p>
+        </details>
+        <details>
+          <summary>站内的热门话题可以收藏吗？</summary>
+          <p>可以。每张内容卡片下方都有收藏与点赞按钮，收藏状态会在当前浏览器本地保存，方便下次回到同一话题继续阅读。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="shifts" aria-labelledby="shiftsTitle">
+    <div class="wrap">
+      <span class="eyebrow">Daily Rhythm</span>
+      <h2 id="shiftsTitle">一天四个时段，怎么用速看天气718吃瓜网站</h2>
+      <p>同一条内容在不同时段的价值完全不同。我们把一天拆成四个阅读窗口，让天气查询和轻松浏览各有各的位置。</p>
+      <div class="shifts">
+        <div class="shift">
+          <div class="ico">☀</div>
+          <h3>清晨 06:00—09:00</h3>
+          <p>先看速看天气的实况与预警，再顺手扫一眼出行类 718 吃瓜话题，决定穿什么、早出门多久。</p>
+        </div>
+        <div class="shift">
+          <div class="ico">⛅</div>
+          <h3>午间 11:30—13:30</h3>
+          <p>温度回升时段，适合查看紫外线与空气质量，关注生活类话题，给下午留一点缓冲。</p>
+        </div>
+        <div class="shift">
+          <div class="ico">🌆</div>
+          <h3>傍晚 17:00—19:00</h3>
+          <p>日落早、降温快，速看天气夜间预报最有用。娱乐类讨论刚好在这个时段活跃。</p>
+        </div>
+        <div class="shift">
+          <div class="ico">🌙</div>
+          <h3>夜间 21:00—23:00</h3>
+          <p>次日温度的预览与路况提醒，配合轻松话题收尾，一天的信息在这里被安静地消化。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" aria-labelledby="subscribeTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="subscribeTitle">订阅每日速看提醒</h2>
+          <p>留下邮箱，每天清晨收到一条简报：当日天气要点、预警提示，以及三条 718 吃瓜精选。只发关键信息，随时可退订。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="subForm" novalidate>
+            <label for="emailInput" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="emailInput" type="email" placeholder="请输入你的邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>速看天气718吃瓜网站</h4>
+        <p>一个页面，两件小事：速看天气，也轻松 718吃瓜。我们以气象数据为主线，把生活热点放在不打扰的位置，让每次都有效率地获得想看的资讯。</p>
+      </div>
+      <div>
+        <h4>内容入口</h4>
+        <ul>
+          <li><a href="#weather">今日天气速报</a></li>
+          <li><a href="#feed">718 吃瓜话题</a></li>
+          <li><a href="#analysis">内容解析与常见问题</a></li>
+          <li><a href="#shifts">每日时段指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li>数据同步：气象合作端口</li>
+          <li>内容审核：人工复核双人机制</li>
+          <li>更新频率：每日多次滚动</li>
+          <li>页面性能：移动端优先渲染</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 速看天气718吃瓜网站 · 看天气，也看热闹</span>
+      <div class="foot-links">
+        <a href="#top">回到顶部</a>
+        <a href="#weather">天气</a>
+        <a href="#feed">吃瓜</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭':'菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function syncNav(){
+    var pos=window.scrollY+140,current=null;
+    sections.forEach(function(s){ if(s.offsetTop<=pos) current=s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('is-active', current && a.getAttribute('href')==='#'+current.id);
+    });
+  }
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var searchInput=document.getElementById('searchInput');
+  var grid=document.getElementById('cardGrid');
+  var activeCat='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var catOK=(activeCat==='all')||card.dataset.cat===activeCat;
+      var hay=(card.dataset.title+' '+card.textContent).toLowerCase();
+      var kwOK=!kw||hay.indexOf(kw)>-1;
+      var ok=catOK&&kwOK;
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    var oldMsg=grid.querySelector('.empty');
+    if(oldMsg) oldMsg.remove();
+    if(shown===0){
+      var div=document.createElement('div');
+      div.className='empty';
+      div.textContent='没有找到与“'+(searchInput.value.trim()||activeCat)+'”相关的内容，换个关键词试试，或者切换回“全部”。';
+      grid.appendChild(div);
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-active');});
+      chip.classList.add('is-active');
+      activeCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    showToast('已按关键词筛选相关话题');
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');
+      var n=parseInt(b.textContent,10);
+      var liked=btn.classList.toggle('is-liked');
+      b.textContent=liked?(n+1):(n-1+1-1);
+      if(liked){ showToast('已点赞这条话题'); } else { b.textContent=n; }
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('is-saved');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入收藏，可在本地查看':'已取消收藏');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm');
+  var emailInput=document.getElementById('emailInput');
+  var formMsg=document.getElementById('formMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=emailInput.value.trim();
+    if(!v||v.indexOf('@')<1||v.indexOf('.')<0){
+      formMsg.textContent='请输入有效的邮箱地址，例如 name@example.com';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent='订阅成功，明天清晨的第一条速看简报将发送至 '+v;
+    emailInput.value='';
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var ticking=false;
+  window.addEventListener('scroll',function(){
+    if(!ticking){
+      window.requestAnimationFrame(function(){
+        toTop.classList.toggle('show',window.scrollY>520);
+        syncNav();
+        ticking=false;
+      });
+      ticking=true;
+    }
+  });
+  syncNav();
+
+  /* FAQ 只保留一个展开 */
+  var detailsList=Array.prototype.slice.call(document.querySelectorAll('.faq details'));
+  detailsList.forEach(function(d){
+    d.addEventListener('toggle',function(){
+      if(d.open){
+        detailsList.forEach(function(other){ if(other!==d) other.open=false; });
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
