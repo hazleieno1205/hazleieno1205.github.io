@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cnn影院官方网站入口_cnn影院在线购票入口_cnn影院排片与会员购票指南</title>
+<meta name="description" content="cnn影院官方网站入口指南：查看CNN影院当前排片、在线选座购票入口、会员权益与影厅介绍，提供官方网址识别与安全购票提示。">
+<meta name="keywords" content="cnn影院官方网站入口,cnn影院,在线购票,cNN影院排片,影院会员">
+<link rel="canonical" href="https://www.cnncinema.example/">
+<meta property="og:title" content="cnn影院官方网站入口_官方购票与排片指南">
+<meta property="og:description" content="进入cnn影院官方网站入口的正确方式，在线选座购票、会员权益与影厅信息一站获取。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f3d5c;
+  --brand-2:#1c7a8c;
+  --accent:#e0a03a;
+  --ink:#14202b;
+  --ink-soft:#4b5c6b;
+  --line:#dbe4ea;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,61,92,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-weight:800;font-size:1.25rem;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-soft);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e3eef3;color:var(--brand);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.toggle{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer;
+}
+@media (max-width:880px){
+  .toggle{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:.5rem 4vw .9rem;gap:.15rem}
+  nav.main a{padding:.7rem .8rem;border-radius:10px}
+}
+
+/* Hero */
+.hero{
+  position:relative;color:#eef6f9;
+  background:linear-gradient(120deg,#0b2f47 0%,#12566b 55%,#1c7a8c 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,160,58,.28),transparent 46%);
+  pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:1;padding:clamp(2.5rem,6vw,5rem) 0;display:grid;gap:2rem}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.3;margin:.4rem 0 .8rem;
+  letter-spacing:.5px;
+}
+.hero p.lead{font-size:clamp(1rem,1.2vw,1.12rem);color:#d3e6ee;max-width:60ch;margin:0 0 1.6rem}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  color:#fdf6e7;padding:.3rem .9rem;border-radius:999px;font-size:.85rem;font-weight:600;
+}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1b04;box-shadow:0 8px 22px rgba(224,160,58,.32)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:transparent;color:#eef6f9;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin-top:.5rem}
+.stat{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:1rem}
+.stat b{display:block;font-size:1.5rem;color:#ffe6b8;line-height:1.2}
+.stat span{font-size:.85rem;color:#c9dde5}
+
+/* Sections */
+section{padding:clamp(2.6rem,5vw,4.5rem) 0}
+section:nth-of-type(even){background:#eef4f7}
+.sec-head{max-width:70ch;margin-bottom:2rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.95rem);margin:0 0 .6rem;color:var(--brand);
+  position:relative;padding-bottom:.5rem;
+}
+.sec-head h2::after{
+  content:"";position:absolute;left:0;bottom:0;width:60px;height:4px;border-radius:4px;
+  background:linear-gradient(90deg,var(--brand-2),var(--accent));
+}
+.sec-head p{color:var(--ink-soft);margin:.4rem 0 0}
+.eyebrow{font-size:.82rem;font-weight:700;letter-spacing:2px;color:var(--brand-2);text-transform:uppercase}
+
+/* Cards grid */
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(15,61,92,.16);border-color:#c3d7e0}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:#dfeaef}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.3rem}
+.card-body h3{margin:.1rem 0 .5rem;font-size:1.08rem;color:var(--brand)}
+.card-body p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.94rem}
+.meta{display:flex;flex-wrap:wrap;gap:.45rem;font-size:.8rem;color:var(--ink-soft)}
+.tag{background:#e6f0f4;color:var(--brand);border:1px solid #cfe0e8;border-radius:999px;padding:.15rem .65rem;font-weight:600}
+.tag.hot{background:#fdf0db;color:#8a5a08;border-color:#f0d3a2}
+
+/* Filter */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-weight:600;font-size:.9rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.searchbox{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+.searchbox input{
+  flex:1 1 240px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:10px;
+  font:inherit;background:#fff;color:var(--ink);
+}
+.searchbox input:focus{border-color:var(--brand-2);outline:2px solid rgba(28,122,140,.25)}
+.empty{display:none;padding:1.2rem;background:#fff;border:1px dashed var(--line);border-radius:12px;color:var(--ink-soft)}
+.empty.show{display:block}
+
+/* Access steps */
+.steps{counter-reset:s;display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:1.2rem;
+  width:32px;height:32px;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand-2);color:#fff;font-weight:700;box-shadow:0 4px 12px rgba(28,122,140,.35);
+}
+.step h3{margin:.7rem 0 .4rem;font-size:1.03rem;color:var(--brand)}
+.step p{margin:0;color:var(--ink-soft);font-size:.93rem}
+
+/* Action bar */
+.actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem}
+.act{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.6rem 1.1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-weight:600;
+  font-size:.92rem;cursor:pointer;transition:all .18s ease;
+}
+.act:hover{border-color:var(--brand-2);background:#e9f3f7;transform:translateY(-1px)}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act .ico{font-size:1rem;line-height:1}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+details.item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.1rem .2rem;
+  box-shadow:0 3px 12px rgba(15,61,92,.06);
+}
+details.item[open]{border-color:#bcd6e0}
+details.item summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:700;color:var(--brand);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.item summary::-webkit-details-marker{display:none}
+details.item summary::after{content:"+";font-size:1.25rem;color:var(--brand-2);transition:transform .2s}
+details.item[open] summary::after{content:"−"}
+details.item .ans{padding:0 1.1rem 1.1rem;color:var(--ink-soft);font-size:.95rem}
+
+/* Notice */
+.notice{
+  background:#fff8e8;border:1px solid #f0d9ac;border-left:6px solid var(--accent);
+  border-radius:12px;padding:1.1rem 1.2rem;color:#6b4a12;
+}
+.notice strong{color:#4a3306}
+.notice ul{margin:.6rem 0 0;padding-left:1.2rem}
+.notice li{margin-bottom:.3rem;font-size:.93rem}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 30px rgba(15,61,92,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.overlay{
+  position:fixed;inset:0;background:rgba(10,26,38,.6);display:none;
+  align-items:center;justify-content:center;padding:5vw;z-index:120;
+}
+.overlay.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem 1.5rem;
+  box-shadow:0 20px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand);font-size:1.15rem}
+.modal p{color:var(--ink-soft);font-size:.94rem;margin:0 0 1rem}
+.modal .close{
+  margin-top:.4rem;background:var(--brand);color:#fff;border:none;border-radius:999px;
+  padding:.6rem 1.4rem;font-weight:700;cursor:pointer;
+}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Footer */
+footer.site{
+  background:#0d2f43;color:#c7d9e2;padding:2.6rem 0 1.6rem;
+}
+footer.site .fgrid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.92rem}
+footer.site a{color:#a9c6d4}
+footer.site a:hover{color:#fff}
+footer.site .copy{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);
+  font-size:.85rem;color:#8fa9b8;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+@media (max-width:768px){
+  .hero .wrap{padding:2.2rem 0 2.6rem}
+  section{padding:2.2rem 0}
+  .g2{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"cnn影院官方网站入口",
+  "alternateName":"cnn影院",
+  "url":"https://www.cnncinema.example/",
+  "description":"cnn影院官方网站入口指南，提供排片查询、在线选座购票入口、会员权益与影厅介绍。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"cnn影院",
+    "url":"https://www.cnncinema.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.cnncinema.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="cnn影院返回顶部"><span class="logo-mark" aria-hidden="true">C</span>cnn影院</a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="main" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">官网入口</a></li>
+        <li><a href="#schedule">今日排片</a></li>
+        <li><a href="#steps">购票流程</a></li>
+        <li><a href="#halls">影厅与会员</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <span class="badge">官方购票渠道 · 实时排片</span>
+      <h1>cnn影院官方网站入口：一键进入官方购票与排片中心</h1>
+      <p class="lead">想快速抵达 cnn影院官方网站入口？本页整理了官方入口的识别方式、影厅配置、会员服务与选座购票说明，帮助你在电脑或手机上顺畅完成从查询排片到取票入场的全过程。</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#steps">查看购票流程</a>
+        <a class="btn btn-ghost" href="#schedule">今日排片速览</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>12</b><span>在映影片</span></div>
+        <div class="stat"><b>8</b><span>主题影厅</span></div>
+        <div class="stat"><b>24h</b><span>线上购票服务</span></div>
+        <div class="stat"><b>4.8</b><span>观众综合评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Schedule</span>
+        <h2>今日排片与热门影片</h2>
+        <p>下面的排片信息每日更新，涵盖正在热映的剧情、动画、动作与经典重映场次。点击标签可筛选类型，输入片名可即时过滤结果。</p>
+      </div>
+
+      <div class="searchbox">
+        <input type="search" id="filmSearch" placeholder="输入片名或类型筛选，例如：深海" aria-label="搜索影片">
+      </div>
+      <div class="filters" role="group" aria-label="影片类型筛选">
+        <button class="chip" data-cat="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="动作" aria-pressed="false">动作</button>
+        <button class="chip" data-cat="动画" aria-pressed="false">动画</button>
+        <button class="chip" data-cat="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-cat="科幻" aria-pressed="false">科幻</button>
+      </div>
+
+      <div class="grid g3" id="filmGrid">
+        <article class="card" data-cat="剧情" data-title="长夜将明">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=60" alt="cnn影院大厅观众排队等候入场" loading="lazy"></div>
+          <div class="card-body">
+            <h3>长夜将明</h3>
+            <p>讲述山城小站值守人的十年守望，节奏克制，情绪细腻，适合安静沉浸的观影体验。</p>
+            <div class="meta"><span class="tag">剧情</span><span class="tag hot">热映</span><span>19:30</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="动画" data-title="深海拾光">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=60" alt="cnn影院放映厅银幕亮起的画面" loading="lazy"></div>
+          <div class="card-body">
+            <h3>深海拾光</h3>
+            <p>手绘风格海洋冒险片，色彩层次丰富，推荐选择 cnn影院巨幕厅观看，画面细节更完整。</p>
+            <div class="meta"><span class="tag">动画</span><span>14:10 / 20:00</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="动作" data-title="钢铁回声">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=60" alt="cnn影院影厅座椅与环绕音响设备" loading="lazy"></div>
+          <div class="card-body">
+            <h3>钢铁回声</h3>
+            <p>高燃动作场面搭配沉浸音效，杜比全景声场次在 cnn影院三号厅限量加开。</p>
+            <div class="meta"><span class="tag">动作</span><span class="tag hot">杜比</span><span>21:15</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="科幻" data-title="星际边界">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=60" alt="观众在cnn影院影厅内准备观影" loading="lazy"></div>
+          <div class="card-body">
+            <h3>星际边界</h3>
+            <p>硬核太空设定与长镜头调度并存，IMAX 制式版本在 cnn影院一号厅每日两场。</p>
+            <div class="meta"><span class="tag">科幻</span><span>16:40 / 22:30</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="剧情" data-title="雨季来信">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=60" alt="cnn影院取票机与影票打印场景" loading="lazy"></div>
+          <div class="card-body">
+            <h3>雨季来信</h3>
+            <p>关于通信与重逢的温情小品，周末午后场适合家庭观众结伴前往。</p>
+            <div class="meta"><span class="tag">剧情</span><span>13:00</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="动画" data-title="云端邮局">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1478147427282-58a87a120781?auto=format&fit=crop&w=800&q=60" alt="cnn影院门口夜景与灯箱招牌" loading="lazy"></div>
+          <div class="card-body">
+            <h3>云端邮局</h3>
+            <p>低幼友好的合家欢动画，中文配音版本排片密集，适合首次观影的小朋友。</p>
+            <div class="meta"><span class="tag">动画</span><span>10:20 / 15:30</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的影片，换个关键词或切换类型试试。</p>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">How To</span>
+        <h2>通过 cnn影院官方网站入口购票的四步流程</h2>
+        <p>从识别官方入口到完成取票，全流程大约三分钟。建议提前十分钟到场，预留取票与检票时间。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>认准入口标识</h3>
+          <p>在浏览器地址栏核对官方域名与 HTTPS 安全锁，首页底部应有备案信息与客服电话，避免进入仿冒页面。</p>
+        </div>
+        <div class="step">
+          <h3>选择影院与场次</h3>
+          <p>在 cnn影院官方网站入口的排片页选择所在城市与门店，确认影片版本、放映时间与座位区价格。</p>
+        </div>
+        <div class="step">
+          <h3>在线选座下单</h3>
+          <p>进入选座图挑选心仪位置，登录会员账号后可自动计算积分抵扣，支付完成后订单立即生效。</p>
+        </div>
+        <div class="step">
+          <h3>凭码取票入场</h3>
+          <p>凭订单二维码在 cnn影院自助取票机打印影票，凭票通过检票口，开场十分钟前可免费改签一次。</p>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="act" id="likeBtn" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span> 点赞 <span id="likeCount">1286</span></button>
+        <button class="act" id="favBtn" aria-pressed="false"><span class="ico" aria-hidden="true">★</span> <span id="favText">收藏本页</span></button>
+        <button class="act" id="copyBtn"><span class="ico" aria-hidden="true">🔗</span> 复制入口链接</button>
+        <button class="act" id="helpBtn"><span class="ico" aria-hidden="true">?</span> 入口鉴别说明</button>
+      </div>
+
+      <div style="margin-top:1.8rem" class="notice">
+        <strong>安全提示：</strong>cnn影院官方网站入口不会要求提供银行卡密码或短信验证码，所有支付均在其官方收银台内完成。
+        <ul>
+          <li>核对页面底部的公司主体与客服号码是否完整。</li>
+          <li>不要在第三方社交群内点击来源不明的"低价代购"链接。</li>
+          <li>如遇可疑页面，可通过官方客服核实订单状态后再处理。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="halls">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Halls &amp; Membership</span>
+        <h2>影厅配置与会员权益说明</h2>
+        <p>cnn影院设有八种主题影厅，覆盖普通厅、巨幕厅、沉浸音效厅与亲子厅，不同厅型在视野、音响与座椅舒适度上各有侧重。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=900&q=60" alt="cnn影院巨幕影厅观众席全景" loading="lazy"></div>
+          <div class="card-body">
+            <h3>巨幕厅与沉浸音效厅</h3>
+            <p>屏幕宽度超过 20 米，配备多声道环绕音响，适合科幻、动作与大片首映场。座位排距加宽，第二层后排视野最佳。首次到店的观众可通过 cnn影院官方网站入口查看各厅座位图，提前避开遮挡位。</p>
+            <div class="meta"><span class="tag">巨幕</span><span class="tag">沉浸音效</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=60" alt="cnn影院会员卡与在线选座界面示意" loading="lazy"></div>
+          <div class="card-body">
+            <h3>会员成长与积分体系</h3>
+            <p>注册会员即可累积观影积分，积分可抵扣购票款或兑换卖品套餐。银卡及以上会员享受提前两小时优先选座、生日当月半价以及免费改签次数提升。会员权益在 cnn影院官方网站入口的会员中心统一管理，跨门店通用。</p>
+            <div class="meta"><span class="tag">积分抵扣</span><span class="tag">优先选座</span><span class="tag">生日礼遇</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?auto=format&fit=crop&w=900&q=60" alt="cnn影院卖品区爆米花与饮品" loading="lazy"></div>
+          <div class="card-body">
+            <h3>卖品套餐与到店服务</h3>
+            <p>卖品区提供爆米花、热饮与小食组合，线上购票时可同步加购套餐并享受组合折扣。亲子厅提供儿童座椅垫与无糖饮品，无障碍通道与轮椅席位可在线预订。</p>
+            <div class="meta"><span class="tag">套餐加购</span><span class="tag">亲子厅</span><span class="tag">无障碍席位</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1608170825938-a8ea0305d46c?auto=format&fit=crop&w=900&q=60" alt="cnn影院大厅电子屏显示当日排片" loading="lazy"></div>
+          <div class="card-body">
+            <h3>包场与团体观影</h3>
+            <p>企业年会、生日包场与校园团体观影可通过 cnn影院官方网站入口的团体预约通道提交需求，客服将在两个工作日内回复场次方案与含餐报价，支持发票开具。</p>
+            <div class="meta"><span class="tag">包场</span><span class="tag">团体票</span><span class="tag">发票</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于 cnn影院官方网站入口的常见问题</h2>
+        <p>以下问题整理自观众在购票、取票与退改签环节中最常遇到的情况，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details class="item" open>
+          <summary>cnn影院官方网站入口如何确认是官方页面？</summary>
+          <div class="ans">请检查地址栏是否显示 HTTPS 安全标识，页面底部应完整列出运营主体、备案编号与客服电话。官方入口不会在购票过程中索取银行卡密码或短信验证码。若页面设计粗劣、域名拼写异常，建议关闭并通过已知书签重新进入。</div>
+        </details>
+        <details class="item">
+          <summary>在线选座后多久需要完成支付？</summary>
+          <div class="ans">选座完成后系统会锁定座位十五分钟，超时未支付将自动释放。支付成功后会收到订单确认信息，凭二维码即可在 cnn影院自助机取票。若支付异常，请勿重复下单，可先查询订单状态。</div>
+        </details>
+        <details class="item">
+          <summary>电影票可以退票或改签吗？</summary>
+          <div class="ans">开场前十分钟可申请一次免费改签，改签目标场次需有余票。退票需在开场前两小时提交，按票面规则收取少量手续费；部分首映场与特惠票不支持退票，具体以订单页说明为准。</div>
+        </details>
+        <details class="item">
+          <summary>会员积分在哪里查看和使用？</summary>
+          <div class="ans">登录 cnn影院官方网站入口的会员中心即可查看积分余额与明细。积分可在结算页勾选抵扣，也可兑换卖品套餐。积分有效期为十二个月，过期前一个月系统会通过站内消息提醒。</div>
+        </details>
+        <details class="item">
+          <summary>儿童观影与身高限制是怎样的？</summary>
+          <div class="ans">一般而言，身高一米三以下的儿童可免费观影但不占座，需由购票成人陪同。亲子厅额外提供儿童座垫与安抚服务。若希望孩子单独占座，建议按普通票购买以确保座位安排。</div>
+        </details>
+        <details class="item">
+          <summary>是否支持团体购票与包场预约？</summary>
+          <div class="ans">支持。十人以上可申请团体优惠价，五十人以上可咨询包场方案。通过官方网站入口提交需求表单后，客服会联系确认场次、座位区与卖品加购内容，并可提供正规发票。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>cnn影院</h4>
+        <p style="font-size:.92rem;color:#a9c6d4;margin:0">提供排片查询、在线选座与会员服务的观影平台，覆盖多主题影厅与全天候线上购票支持。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#top">cnn影院官方网站入口</a></li>
+          <li><a href="#schedule">今日排片速览</a></li>
+          <li><a href="#steps">购票四步流程</a></li>
+          <li><a href="#halls">影厅与会员权益</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">退改签规则</a></li>
+          <li><a href="#halls">团体包场预约</a></li>
+          <li><a href="#steps">入口安全鉴别</a></li>
+          <li><a href="#halls">会员积分说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与时段</h4>
+        <ul>
+          <li>客服时段：每日 09:00–23:00</li>
+          <li>线上购票：24 小时开放</li>
+          <li>更新日期：2026 年 12 月 24 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 cnn影院官方网站入口 · 本页为入口指引页面</span>
+      <span>购票请以官方页面展示的场次与票价为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">入口鉴别说明</h3>
+    <p id="modalText">请在浏览器地址栏确认 HTTPS 标识，并核对页面底部的运营主体与备案信息。官方渠道不会索要银行卡密码或短信验证码。若你对某个链接存疑，建议直接关闭页面，再通过已验证的书签重新进入 cnn影院官方网站入口。</p>
+    <button class="close" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function setActive(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(s, i){
+      if(s && s.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* 搜索 + 标签筛选 */
+  var grid = document.getElementById('filmGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input = document.getElementById('filmSearch');
+  var empty = document.getElementById('emptyTip');
+  var currentCat = '全部';
+
+  function applyFilter(){
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(c){
+      var cat = c.getAttribute('data-cat');
+      var title = c.getAttribute('data-title').toLowerCase();
+      var text = c.textContent.toLowerCase();
+      var okCat = (currentCat === '全部' || cat === currentCat);
+      var okQ = (!q || title.indexOf(q) > -1 || text.indexOf(q) > -1);
+      var visible = okCat && okQ;
+      c.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    empty.classList.toggle('show', shown === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? 1287 : 1286;
+    showToast(liked ? '已为入口指引点赞' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favText.textContent = faved ? '已收藏' : '收藏本页';
+    showToast(faved ? '已收藏 cnn影院官方网站入口' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    var done = function(){ showToast('入口链接已复制到剪贴板'); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast('入口链接已复制到剪贴板'); }
+    catch(e){ showToast('请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 弹窗 */
+  var overlay = document.getElementById('overlay');
+  var helpBtn = document.getElementById('helpBtn');
+  var modalClose = document.getElementById('modalClose');
+  helpBtn.addEventListener('click', function(){
+    overlay.classList.add('show');
+    modalClose.focus();
+  });
+  modalClose.addEventListener('click', function(){ overlay.classList.remove('show'); });
+  overlay.addEventListener('click', function(e){ if(e.target === overlay) overlay.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') overlay.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
